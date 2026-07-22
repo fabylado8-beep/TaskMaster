@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>TaskMaster| Gestion de tâches Personnelle</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+  <h1>TaskMaster</h1>
+  <p>Application  professionnelle de Gestion de tâches Personnelle </p>
+</header>
+
+<main class="container">
+  <!-- FORMULAIRE D'AJOUT -->
+  <form class="task-form" id="taskForm">
+    <input type="text" id="title" placeholder="Titre de la tâche" required maxlength="50">
+    <input type="text" id="description" placeholder="Description" maxlength="120">
+    <select id="priority">
+      <option value="basse">Priorité: Basse</option>
+      <option value="moyenne" selected>Priorité: Moyenne</option>
+      <option value="haute">Priorité: Haute</option>
+    </select>
+    <button class="btn" type="submit">+ Ajouter la tâche</button>
+  </form>
+
+  <!-- FILTRES -->
+  <div class="filters">
+    <button class="filter-btn active" data-filter="all">Toutes</button>
+    <button class="filter-btn" data-filter="active">En cours</button>
+    <button class="filter-btn" data-filter="completed">Complétées</button>
+  </div>
+
+  <!-- LISTE DES TACHES -->
+  <div class="tasks-grid" id="tasksGrid"></div>
+</main>
+
+<script src="app.js"></script>
+</body>
+</html>
